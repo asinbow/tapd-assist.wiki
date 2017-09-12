@@ -1,12 +1,15 @@
-## 背景
-TAPD中的成员列表信息和我们公司的管理是不同步的，离职人员没有及时被移除权限。
+## 动机
+- TAPD中的成员列表信息有时候和公司的管理是不同步的，比如离职人员没有及时标记为离职状态。
+- External API可以通过自定义的API，调整TAPD助手在一些页面的特性。
 
-## 功能描述
-- 在设置页面的 “外部API” 填入被调用的接口，并保存
-- 进入TAPD “成员列表” 页面，会请求在设置页保存的API
+## 功能
+- 在设置页面的 “外部API” 填入URL，并保存
+
+### 成员列表页面标签
+- 进入TAPD “成员列表” 页面，插件会请求在设置页保存的API `{api: 'user-info'}`
 - 根据Response中Tags，在成员列表展示标签（例如：打上 “离职” Tag）
 
-## API规范
+#### API规范
 * POST BODY JSON
 
 ```javascript
@@ -63,7 +66,7 @@ TAPD中的成员列表信息和我们公司的管理是不同步的，离职人�
 }
 ```
 
-## Test
+#### Test
 test external API：https://platform-179306.appspot.com/tapd-assist-external-api-test
 
 在TAPD助手中测试会提交贵公司数据，我们承诺不会搜集记录这些数据。
