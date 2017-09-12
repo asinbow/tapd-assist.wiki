@@ -44,19 +44,18 @@ TAPD中的成员列表信息和我们公司的管理是不同步的，离职人�
         // status: '',
         tags: [
           {
-            name: '', // tag name
-            value: '',
-            rowStyle: [
-              {
-                backgroundColor: "rgba(0, 255, 0, 0.2)", // example
-              }
-            ], // row style
-            style: [
-              {
-                backgroundColor: "green", // example
-              }
-            ], // tag style
+            name: '离职', // tag name
+            value: 'leave',
+            style: {  // tag css style
+              fontSize: '10px',
+              color: 'white',
+              backgroundColor: 'green'
+            },
+            rowStyle: { // change row css style
+              backgroundColor: "rgba(0, 255, 0, 0.2)"
+            }
           }
+          // ... other tags
         ]
       }
     ]
