@@ -66,8 +66,8 @@
 }
 ```
 
-#### Test
-test external API：https://platform-179306.appspot.com/tapd-assist-external-api-test
+## External API test URL (用于测试)
+https://platform-179306.appspot.com/tapd-assist-external-api-test (位于GAE，需要翻墙)
 
 在TAPD助手中测试会提交贵公司数据，我们承诺不会搜集记录这些数据。
 
