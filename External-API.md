@@ -10,7 +10,7 @@
 - 根据Response中Tags，在成员列表展示标签（例如：打上 “离职” Tag）
 
 #### API规范
-* POST BODY JSON
+* `POST` BODY `JSON`
 
 ```javascript
 {
