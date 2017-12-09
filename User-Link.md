@@ -5,7 +5,8 @@
 ## 功能
 - 在设置页面的 “用户链接” 填入URL（可以自定义的），并保存
 ```
-xiaoman-message://utils/chat?nickname={{user}}&title={{title}}&url={{url}} // 这里使用小满即时通作为示例
+// 这里使用小满即时通作为示例
+xiaoman-message://utils/chat?nickname={{user}}&title={{title}}&url={{url}}
 ```
 - 将需求/缺陷/任务中的单个人员转换为链接，点击产生相应的行为
 
